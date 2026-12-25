@@ -5257,6 +5257,12 @@
 		(uuid "f1a5b550-0525-4c36-a300-125970147615")
 	)
 	(junction
+		(at 130.81 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0170ed03-17e2-4d02-a2ee-62d5d64653a5")
+	)
+	(junction
 		(at 372.11 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5303,6 +5309,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "26f4f880-ef0c-4998-9e97-2df5f9e61bb4")
+	)
+	(junction
+		(at 254 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30b9b64e-1b22-46ca-b7b7-9bf2aec6c6e1")
 	)
 	(junction
 		(at 62.23 110.49)
@@ -5473,10 +5485,28 @@
 		(uuid "da498a36-ffe5-4cc9-a831-79a74aa0a65f")
 	)
 	(junction
+		(at 375.92 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dd49734b-6d15-4fdd-9e69-e3e62c28bc25")
+	)
+	(junction
+		(at 125.73 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ddb7f8ab-478b-467d-9bd1-2f6a0ecf43af")
+	)
+	(junction
 		(at 203.2 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e15fd541-5ac4-43f1-9745-0a363c704369")
+	)
+	(junction
+		(at 254 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e39bb6c2-bf08-4951-8239-0776da1acd6c")
 	)
 	(junction
 		(at 176.53 27.94)
@@ -5491,6 +5521,18 @@
 		(uuid "e704d266-22b4-40e3-9af7-ae33c397e60c")
 	)
 	(junction
+		(at 66.04 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7debccc-b6dd-4a8a-a8c5-172aad0338e6")
+	)
+	(junction
+		(at 375.92 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f0dc37ff-21e8-4a1d-bf46-b115c26a72b3")
+	)
+	(junction
 		(at 322.58 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5501,6 +5543,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fce63f75-b822-4eeb-87b3-893a71a5a3d7")
+	)
+	(junction
+		(at 73.66 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff4d6926-27f7-4ca4-a986-e0d9f951fbf6")
 	)
 	(no_connect
 		(at 331.47 81.28)
@@ -5828,6 +5876,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 147.32) (xy 66.04 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ae84aeb-eaaa-4e17-ba0c-7d96c2f4e9d6")
+	)
+	(wire
+		(pts
 			(xy 303.53 50.8) (xy 299.72 50.8)
 		)
 		(stroke
@@ -5888,7 +5946,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 102.87) (xy 163.83 102.87)
+			(xy 125.73 102.87) (xy 130.81 102.87)
 		)
 		(stroke
 			(width 0)
@@ -6115,6 +6173,16 @@
 			(type default)
 		)
 		(uuid "472d6d6c-9b77-43aa-8827-0eacd9a0d367")
+	)
+	(wire
+		(pts
+			(xy 373.38 77.47) (xy 375.92 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49c87c62-d429-42dc-b601-b76f4df79796")
 	)
 	(wire
 		(pts
@@ -6608,6 +6676,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 110.49) (xy 130.81 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7750ccc3-231a-42d6-9b40-7158e14928b5")
+	)
+	(wire
+		(pts
 			(xy 49.53 160.02) (xy 52.07 160.02)
 		)
 		(stroke
@@ -6755,6 +6833,16 @@
 			(type default)
 		)
 		(uuid "88fea050-4ed0-4915-9711-2321226fd540")
+	)
+	(wire
+		(pts
+			(xy 254 73.66) (xy 265.43 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ab3a95b-18fb-4980-8335-48dac2651a4f")
 	)
 	(wire
 		(pts
@@ -6915,6 +7003,16 @@
 			(type default)
 		)
 		(uuid "98f57e72-9d0d-4f97-857e-ef004cf63e2a")
+	)
+	(wire
+		(pts
+			(xy 254 81.28) (xy 265.43 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "990ed875-5ea1-4b0d-b31d-f2ab38f201ab")
 	)
 	(wire
 		(pts
@@ -7418,6 +7516,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 154.94) (xy 80.01 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5ef9809-af9b-4417-b0c4-6b30c4287842")
+	)
+	(wire
+		(pts
 			(xy 203.2 59.69) (xy 203.2 62.23)
 		)
 		(stroke
@@ -7618,6 +7726,26 @@
 	)
 	(wire
 		(pts
+			(xy 375.92 77.47) (xy 389.89 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d83b7da8-6411-46be-bbbd-48c41f6f6cde")
+	)
+	(wire
+		(pts
+			(xy 66.04 147.32) (xy 80.01 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dae5c4e4-6877-49cd-bbf0-b5dd1af0b9a7")
+	)
+	(wire
+		(pts
 			(xy 160.02 74.93) (xy 163.83 74.93)
 		)
 		(stroke
@@ -7788,6 +7916,26 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 102.87) (xy 163.83 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef185301-1673-4b7b-bfd5-6f653e8ab8c4")
+	)
+	(wire
+		(pts
+			(xy 66.04 154.94) (xy 73.66 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef75634a-0048-4593-9831-6668fdef58ef")
+	)
+	(wire
+		(pts
 			(xy 303.53 55.88) (xy 299.72 55.88)
 		)
 		(stroke
@@ -7855,6 +8003,16 @@
 			(type default)
 		)
 		(uuid "f6a9b8bf-77f0-4528-b504-c3f0b61c9a6a")
+	)
+	(wire
+		(pts
+			(xy 375.92 85.09) (xy 389.89 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b883cf-0f14-42b0-bafb-94adf4817a41")
 	)
 	(wire
 		(pts
@@ -8066,6 +8224,16 @@
 		)
 		(uuid "1bd239ee-9535-47c4-ad01-b1ceaa3882b5")
 	)
+	(label "+3V3"
+		(at 63.5 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1cfe7165-1003-4dc3-be18-12a00cfae52e")
+	)
 	(label "BIAS_E"
 		(at 52.07 78.74 0)
 		(effects
@@ -8076,6 +8244,16 @@
 		)
 		(uuid "1fb4c5f2-9728-472f-8354-e9e2cb04598c")
 	)
+	(label "DIN"
+		(at 388.62 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21be9ba2-8415-4606-9162-02638e61bf40")
+	)
 	(label "+3V3A"
 		(at 214.63 52.07 0)
 		(effects
@@ -8085,6 +8263,16 @@
 			(justify left bottom)
 		)
 		(uuid "223d18cf-6724-4848-9412-5abe7d59cf01")
+	)
+	(label "DOUT"
+		(at 299.72 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22ac5cfa-cf68-4b6c-b3ea-fe168f27bd26")
 	)
 	(label "E2N"
 		(at 148.59 46.99 180)
@@ -8296,16 +8484,6 @@
 		)
 		(uuid "482c5620-f4a5-48c8-9ba8-26b6fac2dab0")
 	)
-	(label "DOUT"
-		(at 388.62 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4d8634a9-e226-4816-9c32-03170d56a1c9")
-	)
 	(label "+3V3A"
 		(at 227.33 105.41 0)
 		(effects
@@ -8315,6 +8493,16 @@
 			(justify left bottom)
 		)
 		(uuid "4df18981-cccf-4608-a78b-9de3f10dba4f")
+	)
+	(label "+3V3"
+		(at 373.38 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e51da53-7d6f-4ea4-a2b1-9e98cb36829d")
 	)
 	(label "+3V3"
 		(at 238.76 71.12 0)
@@ -8865,16 +9053,6 @@
 			(justify left bottom)
 		)
 		(uuid "c5a80fce-b710-415a-bfe5-b2cf4352c976")
-	)
-	(label "DIN"
-		(at 299.72 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cd31cfc9-ffe4-4370-97f6-2030f0f80041")
 	)
 	(label "SW"
 		(at 217.17 186.69 180)
@@ -9723,6 +9901,84 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 375.92 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1d9563d1-f581-4386-87c0-475c9af3ede8")
+		(property "Reference" "#PWR045"
+			(at 375.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 375.92 89.662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 375.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 375.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d79d1ac5-c680-45b2-8d78-6aa84101b491")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -12008,7 +12264,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "300"
+		(property "Value" "1M"
 			(at 177.8 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13060,6 +13316,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 389.89 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60617aae-f3d8-44a0-bed9-cb9e980f9e59")
+		(property "Reference" "C28"
+			(at 393.7 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 393.7 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 390.8552 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 389.89 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 389.89 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d90cc5e4-7e02-4b51-9ddb-198356f425d9")
+		)
+		(pin "1"
+			(uuid "5d1cbb1f-733f-4478-9dd1-bd52d1b3801c")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "NRF54L15-QFAA-R:NRF54L15-QFAA-R")
 		(at 344.17 44.45 0)
 		(unit 1)
@@ -13405,6 +13743,88 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 375.92 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6240666c-da6f-4ca0-8fd1-5f3babfa0655")
+		(property "Reference" "C29"
+			(at 379.73 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uf"
+			(at 379.73 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 376.8852 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 375.92 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6a1a4df5-5e33-48ae-aa81-ed1190bfa2c5")
+		)
+		(pin "1"
+			(uuid "6573ab16-957a-4bf3-b3f8-eba60fc4bf51")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -14444,6 +14864,88 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 265.43 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "728c58f4-7152-451b-abcc-3495553b3563")
+		(property "Reference" "C32"
+			(at 269.24 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 269.24 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.3952 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 265.43 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f45f893a-2702-4bbc-a430-5db03bc4b43e")
+		)
+		(pin "1"
+			(uuid "4bfa69b7-9d75-4195-b440-3935053bef0b")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 351.79 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -15253,6 +15755,88 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 66.04 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "841720dd-306e-4f52-bbf3-0c9c5602e917")
+		(property "Reference" "C30"
+			(at 69.85 149.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 69.85 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.0052 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 66.04 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d00175c2-e8a7-451e-a9e8-1e5f40b2b4e7")
+		)
+		(pin "1"
+			(uuid "0f583fba-870a-4df7-95fa-a7fab24fdac9")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -16869,10 +17453,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bbdc899a-4f80-4169-b97d-d9a8629f43be")
 		(property "Reference" "C3"
-			(at 129.54 105.4099 0)
+			(at 125.984 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16883,7 +17466,7 @@
 			)
 		)
 		(property "Value" "1uf"
-			(at 129.54 107.9499 0)
+			(at 120.904 110.998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17207,7 +17790,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "300"
+		(property "Value" "1M"
 			(at 177.8 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17339,6 +17922,87 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 130.81 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9c28e70-c804-4088-8613-a02c0102717c")
+		(property "Reference" "C33"
+			(at 131.318 104.394 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 128.524 111.506 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 131.7752 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 130.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ef91068e-2f2e-411c-8106-d46bc2b49d33")
+		)
+		(pin "1"
+			(uuid "a9801b06-d0c5-4e7f-99ad-5094f068676f")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -17735,6 +18399,88 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 80.01 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5e8d952-7ed4-4a2c-a515-3553b2201cf8")
+		(property "Reference" "C31"
+			(at 83.82 149.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 83.82 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.9752 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 80.01 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "19e6a151-6d6b-4587-9b25-6fc1c55acbf4")
+		)
+		(pin "1"
+			(uuid "06a13e85-53a8-43e8-a281-efc3cd6772d1")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -19139,6 +19885,84 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.66 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f61c8b86-c613-4ac9-8975-8b8fde9450dd")
+		(property "Reference" "#PWR046"
+			(at 73.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 159.512 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 73.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcd08c26-2e5f-471f-b774-1bf92de06bc0")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
