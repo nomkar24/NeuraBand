@@ -5013,6 +5013,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 17.78 20.32)
@@ -5375,6 +5490,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "526914d2-87f0-4ec0-a1e3-bc18cfbb2f9e")
+	)
+	(junction
+		(at 321.31 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59ed4d1c-fa07-490b-b30e-85b26f752c1b")
 	)
 	(junction
 		(at 99.06 86.36)
@@ -7843,6 +7964,16 @@
 			(type default)
 		)
 		(uuid "d5f55548-7877-4c46-80bc-28806e035d7a")
+	)
+	(wire
+		(pts
+			(xy 337.82 152.4) (xy 325.12 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d640a743-3e96-4b25-9cb6-ec233bd82de6")
 	)
 	(wire
 		(pts
@@ -10369,6 +10500,85 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "C46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 321.31 77.47 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "14e0e8ff-8db1-4574-a7a5-b573da508281")
+		(property "Reference" "#FLG01"
+			(at 319.405 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 317.5 77.4699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 321.31 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 321.31 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ec36601-2b27-47f7-9fce-8382ff7a2c6b")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -16389,7 +16599,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 332.74 152.4 0)
+		(at 345.44 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16400,7 +16610,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f9a24f1-6536-4fb1-b16d-7101af38ba50")
 		(property "Reference" "#PWR037"
-			(at 332.74 158.75 0)
+			(at 345.44 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16411,7 +16621,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 332.74 156.972 0)
+			(at 345.44 156.972 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16421,7 +16631,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 332.74 152.4 0)
+			(at 345.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16432,7 +16642,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 332.74 152.4 0)
+			(at 345.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16443,7 +16653,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 332.74 152.4 0)
+			(at 345.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18812,6 +19022,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 325.12 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "beccb415-0cca-466c-9e35-e666f341ca9e")
+		(property "Reference" "#FLG03"
+			(at 325.12 150.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 325.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 325.12 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 325.12 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "938138ab-7647-4c2f-96b9-7d0a5efbbaca")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 241.3 99.06 0)
 		(unit 1)
@@ -19535,7 +19823,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 328.93 152.4 90)
+		(at 341.63 152.4 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19546,7 +19834,7 @@
 		(fields_autoplaced yes)
 		(uuid "cd2a98eb-d3c6-4ae8-9a9c-5c420c30fa85")
 		(property "Reference" "C25"
-			(at 328.93 144.78 90)
+			(at 341.63 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19556,7 +19844,7 @@
 			)
 		)
 		(property "Value" "1uf"
-			(at 328.93 147.32 90)
+			(at 341.63 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19566,7 +19854,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 332.74 151.4348 0)
+			(at 345.44 151.4348 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19577,7 +19865,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 328.93 152.4 0)
+			(at 341.63 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19588,7 +19876,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 328.93 152.4 0)
+			(at 341.63 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20406,6 +20694,85 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 176.53 27.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e1da7219-3890-4353-8575-6ce97acd2c06")
+		(property "Reference" "#FLG02"
+			(at 174.625 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 172.72 27.9399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 176.53 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79917573-e424-4dff-bcbd-00240c9367bc")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)

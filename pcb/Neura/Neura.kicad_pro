@@ -648,7 +648,7 @@
         "uuid": "cce34df8-81da-4567-8d05-2d6640d6f653"
       }
     ],
-    "used_designators": "#PWR44,#PWR47-49,C34-49",
+    "used_designators": "#FLG1-3,#PWR44,#PWR47-49,C34-49",
     "variants": []
   },
   "sheets": [
