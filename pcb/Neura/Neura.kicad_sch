@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20260306)
+	(version 20261130)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "11.0")
 	(uuid "cce34df8-81da-4567-8d05-2d6640d6f653")
 	(paper "A3")
 	(title_block
@@ -3406,6 +3406,392 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Pack04"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RN"
+				(at -7.62 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Pack04"
+				(at 5.08 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 6.985 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4 resistor network, parallel topology"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R network parallel topology isolated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Pack04_0_1"
+				(rectangle
+					(start -6.35 -2.413)
+					(end 3.81 2.413)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -5.715 1.905)
+					(end -4.445 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.905) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -5.08 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.175 1.905)
+					(end -1.905 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.905) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -2.54 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.635 1.905)
+					(end 0.635 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.905) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.905 1.905)
+					(end 3.175 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.905) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Pack04_1_1"
+				(pin passive line
+					(at -5.08 -5.08 90)
+					(length 2.54)
+					(name "R1.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -5.08 90)
+					(length 2.54)
+					(name "R2.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "R3.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "R4.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "R4.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "R3.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "R2.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 270)
+					(length 2.54)
+					(name "R1.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "NRF54L15-QFAA-R:NRF54L15-QFAA-R"
 			(pin_names
 				(offset 1.016)
@@ -4220,6 +4606,7 @@
 					)
 				)
 			)
+			(symbol "NRF54L15-QFAA-R_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "Regulator_Linear:MCP1826S"
@@ -4896,6 +5283,7 @@
 					)
 				)
 			)
+			(symbol "SW_Push_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "power:GND"
@@ -5126,6 +5514,7 @@
 					)
 				)
 			)
+			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 	)
@@ -5817,7 +6206,17 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 39.37) (xy 152.4 39.37)
+			(xy 160.02 57.15) (xy 163.83 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "017f2aec-c4ca-491f-aac1-56229ec2188e")
+	)
+	(wire
+		(pts
+			(xy 148.59 39.37) (xy 149.86 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5947,6 +6346,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 72.39) (xy 163.83 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "101823d5-032a-4826-a42b-8b457ed8b157")
+	)
+	(wire
+		(pts
 			(xy 34.29 167.64) (xy 34.29 170.18)
 		)
 		(stroke
@@ -5954,6 +6363,16 @@
 			(type default)
 		)
 		(uuid "10e55057-8874-4dcb-8998-e3d98379ce84")
+	)
+	(wire
+		(pts
+			(xy 160.02 41.91) (xy 163.83 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13224f96-b416-441b-ae1e-aba90a260ef9")
 	)
 	(wire
 		(pts
@@ -5977,7 +6396,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 36.83) (xy 152.4 36.83)
+			(xy 148.59 36.83) (xy 149.86 36.83)
 		)
 		(stroke
 			(width 0)
@@ -6007,7 +6426,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 52.07) (xy 152.4 52.07)
+			(xy 148.59 52.07) (xy 149.86 52.07)
 		)
 		(stroke
 			(width 0)
@@ -6107,6 +6526,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 87.63) (xy 149.86 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "220e7d4f-3f64-458d-a949-9a9f3766a6cf")
+	)
+	(wire
+		(pts
 			(xy 388.62 43.18) (xy 384.81 43.18)
 		)
 		(stroke
@@ -6127,16 +6556,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 44.45) (xy 163.83 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "249b6c70-065e-409b-812b-44b273317da3")
-	)
-	(wire
-		(pts
 			(xy 347.98 81.28) (xy 347.98 77.47)
 		)
 		(stroke
@@ -6147,6 +6566,26 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 72.39) (xy 149.86 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27c5f4f5-3ced-4ba9-8429-0397a108b216")
+	)
+	(wire
+		(pts
+			(xy 160.02 74.93) (xy 161.29 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28ba6875-ff2b-4a0a-a1dc-873f30c334a1")
+	)
+	(wire
+		(pts
 			(xy 125.73 102.87) (xy 130.81 102.87)
 		)
 		(stroke
@@ -6154,16 +6593,6 @@
 			(type default)
 		)
 		(uuid "29c6e273-afc1-4094-8eae-815cb88a4ce7")
-	)
-	(wire
-		(pts
-			(xy 160.02 90.17) (xy 163.83 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a4ce133-16d5-496c-b234-65e83f4f349e")
 	)
 	(wire
 		(pts
@@ -6187,6 +6616,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 77.47) (xy 163.83 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32c5823c-d011-4904-89a9-13b74e087769")
+	)
+	(wire
+		(pts
 			(xy 361.95 166.37) (xy 361.95 179.07)
 		)
 		(stroke
@@ -6194,6 +6633,16 @@
 			(type default)
 		)
 		(uuid "35f8377c-37f4-4c1f-a59e-cd8eaa847d36")
+	)
+	(wire
+		(pts
+			(xy 162.56 90.17) (xy 162.56 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36f58597-d5f0-4678-882a-c47108109249")
 	)
 	(wire
 		(pts
@@ -6237,13 +6686,13 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 90.17) (xy 152.4 90.17)
+			(xy 161.29 74.93) (xy 161.29 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3a4e57a4-0756-42ea-beb5-d0a18ac9ab73")
+		(uuid "3a99ed12-0130-4a31-8e91-404000c203b6")
 	)
 	(wire
 		(pts
@@ -6334,16 +6783,6 @@
 			(type default)
 		)
 		(uuid "4118976a-571f-4ebf-a03c-f32eada15379")
-	)
-	(wire
-		(pts
-			(xy 148.59 74.93) (xy 152.4 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4262dd4f-3bfa-42c0-bad4-18926d3fbf86")
 	)
 	(wire
 		(pts
@@ -6567,7 +7006,17 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 77.47) (xy 152.4 77.47)
+			(xy 163.83 87.63) (xy 163.83 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "575a6d61-cf47-4bfa-a792-dbc53ce7f418")
+	)
+	(wire
+		(pts
+			(xy 148.59 74.93) (xy 149.86 74.93)
 		)
 		(stroke
 			(width 0)
@@ -6594,16 +7043,6 @@
 			(type default)
 		)
 		(uuid "5a74915d-d6c1-4b56-a75e-0f5fab29cacf")
-	)
-	(wire
-		(pts
-			(xy 148.59 67.31) (xy 152.4 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ab1b4a0-9dce-4645-a726-17831bae8753")
 	)
 	(wire
 		(pts
@@ -6767,7 +7206,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 85.09) (xy 152.4 85.09)
+			(xy 148.59 85.09) (xy 149.86 85.09)
 		)
 		(stroke
 			(width 0)
@@ -6844,6 +7283,16 @@
 			(type default)
 		)
 		(uuid "71b84da8-d12c-49e4-bf62-55ccbbc4e3ed")
+	)
+	(wire
+		(pts
+			(xy 148.59 69.85) (xy 149.86 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72447423-d152-4297-be2e-dd20898559f5")
 	)
 	(wire
 		(pts
@@ -6927,7 +7376,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 59.69) (xy 152.4 59.69)
+			(xy 148.59 57.15) (xy 149.86 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6967,16 +7416,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 69.85) (xy 152.4 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c9f1afd-1bad-4981-a927-d1a6e215e596")
-	)
-	(wire
-		(pts
 			(xy 175.26 171.45) (xy 175.26 172.72)
 		)
 		(stroke
@@ -6984,16 +7423,6 @@
 			(type default)
 		)
 		(uuid "7ef9f2ba-6ef1-4438-8a43-6b97b0757744")
-	)
-	(wire
-		(pts
-			(xy 160.02 59.69) (xy 163.83 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f7483e4-92c4-499e-a636-5806df0ffebc")
 	)
 	(wire
 		(pts
@@ -7097,6 +7526,26 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 67.31) (xy 149.86 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cccd8c6-d6f9-4f6f-a603-7924823b4d20")
+	)
+	(wire
+		(pts
+			(xy 163.83 57.15) (xy 163.83 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d9077fc-5c08-4e5f-8fa8-b2bd088eea53")
+	)
+	(wire
+		(pts
 			(xy 243.84 125.73) (xy 256.54 125.73)
 		)
 		(stroke
@@ -7124,6 +7573,16 @@
 			(type default)
 		)
 		(uuid "8f3e7bd5-4676-4473-aedc-09843e018a22")
+	)
+	(wire
+		(pts
+			(xy 163.83 41.91) (xy 163.83 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9133ccc8-3a0b-4df5-8e69-cc792475cd40")
 	)
 	(wire
 		(pts
@@ -7157,7 +7616,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 62.23) (xy 152.4 62.23)
+			(xy 148.59 59.69) (xy 149.86 59.69)
 		)
 		(stroke
 			(width 0)
@@ -7334,6 +7793,16 @@
 			(type default)
 		)
 		(uuid "9d19f3c8-c1f5-4511-9d22-914dee2fba45")
+	)
+	(wire
+		(pts
+			(xy 148.59 41.91) (xy 149.86 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d33628b-8007-475d-a55a-92b6605cfca6")
 	)
 	(wire
 		(pts
@@ -7527,13 +7996,23 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 82.55) (xy 152.4 82.55)
+			(xy 148.59 82.55) (xy 149.86 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b00113e8-1e88-4226-b3a3-14d054f1b80a")
+	)
+	(wire
+		(pts
+			(xy 162.56 92.71) (xy 163.83 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b00e7bb6-5595-42c9-b564-751815eb6af1")
 	)
 	(wire
 		(pts
@@ -7727,7 +8206,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 46.99) (xy 152.4 46.99)
+			(xy 148.59 44.45) (xy 149.86 44.45)
 		)
 		(stroke
 			(width 0)
@@ -7754,6 +8233,16 @@
 			(type default)
 		)
 		(uuid "c49b77b6-b025-43f0-bd14-780069f57f65")
+	)
+	(wire
+		(pts
+			(xy 160.02 87.63) (xy 163.83 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5c89cb3-7028-4743-9124-5089ec80b743")
 	)
 	(wire
 		(pts
@@ -7814,6 +8303,16 @@
 			(type default)
 		)
 		(uuid "c90843dd-5ad2-4bd5-815d-432e9cacb43b")
+	)
+	(wire
+		(pts
+			(xy 160.02 52.07) (xy 163.83 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c994322e-07f6-400b-913b-84556ddb5acc")
 	)
 	(wire
 		(pts
@@ -8007,13 +8506,13 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 74.93) (xy 163.83 74.93)
+			(xy 160.02 59.69) (xy 160.02 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dbf6a291-b129-44d2-b062-6903e730b986")
+		(uuid "dcc1874e-ce30-444d-906e-4b694def433c")
 	)
 	(wire
 		(pts
@@ -8057,7 +8556,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 92.71) (xy 152.4 92.71)
+			(xy 148.59 90.17) (xy 149.86 90.17)
 		)
 		(stroke
 			(width 0)
@@ -8097,13 +8596,13 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 44.45) (xy 152.4 44.45)
+			(xy 160.02 90.17) (xy 162.56 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e7952553-a17d-4553-9573-00c7751b9a02")
+		(uuid "e75992d0-609f-4a02-95ae-0eb78bb5b76f")
 	)
 	(wire
 		(pts
@@ -8137,16 +8636,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 92.71) (xy 163.83 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8b72013-3262-42bd-bc85-43fffdbfbac9")
-	)
-	(wire
-		(pts
 			(xy 388.62 58.42) (xy 384.81 58.42)
 		)
 		(stroke
@@ -8177,7 +8666,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 54.61) (xy 152.4 54.61)
+			(xy 148.59 54.61) (xy 149.86 54.61)
 		)
 		(stroke
 			(width 0)
@@ -8214,6 +8703,16 @@
 			(type default)
 		)
 		(uuid "ef185301-1673-4b7b-bfd5-6f653e8ab8c4")
+	)
+	(wire
+		(pts
+			(xy 160.02 44.45) (xy 160.02 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef1de381-b7fa-474a-855f-c1152d80bcb2")
 	)
 	(wire
 		(pts
@@ -8327,16 +8826,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 77.47) (xy 163.83 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8f9b426-74cc-4bfb-8c8d-97e67903437c")
-	)
-	(wire
-		(pts
 			(xy 99.06 45.72) (xy 109.22 45.72)
 		)
 		(stroke
@@ -8344,16 +8833,6 @@
 			(type default)
 		)
 		(uuid "f97156d7-c064-4a35-85dc-197f43906479")
-	)
-	(wire
-		(pts
-			(xy 160.02 52.07) (xy 163.83 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f97fad0e-aad6-4eea-8a85-8447af8adbb8")
 	)
 	(wire
 		(pts
@@ -8425,6 +8904,16 @@
 		)
 		(uuid "fe77a519-c2ad-4e88-9e10-47f169220625")
 	)
+	(wire
+		(pts
+			(xy 160.02 72.39) (xy 163.83 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fecc191a-1a27-4c8b-b325-b0198de4701f")
+	)
 	(label "1N"
 		(at 100.33 59.69 0)
 		(effects
@@ -8446,7 +8935,7 @@
 		(uuid "05be940f-997d-40a8-926f-f51f8c8dffb2")
 	)
 	(label "E6N"
-		(at 148.59 77.47 180)
+		(at 148.59 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8616,7 +9105,7 @@
 		(uuid "22ac5cfa-cf68-4b6c-b3ea-fe168f27bd26")
 	)
 	(label "E2N"
-		(at 148.59 46.99 180)
+		(at 148.59 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8636,7 +9125,7 @@
 		(uuid "2359adc9-178e-4b85-825f-643cd91692e8")
 	)
 	(label "E2P"
-		(at 148.59 44.45 180)
+		(at 148.59 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8646,7 +9135,7 @@
 		(uuid "27de506d-bb6a-4c88-b4ad-b6c164fbd02d")
 	)
 	(label "E4P"
-		(at 148.59 59.69 180)
+		(at 148.59 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8666,7 +9155,7 @@
 		(uuid "28d6cb23-31ca-4a7c-82a4-c3edc3dc8e76")
 	)
 	(label "E8N"
-		(at 148.59 92.71 180)
+		(at 148.59 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8796,7 +9285,7 @@
 		(uuid "4022f9a3-0208-4904-bcd3-0f67a7402493")
 	)
 	(label "E6P"
-		(at 148.59 74.93 180)
+		(at 148.59 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9055,6 +9544,16 @@
 		)
 		(uuid "7951cbad-2e68-4146-a602-c15e5809bb2a")
 	)
+	(label "E8P"
+		(at 148.59 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c72fdb1-bdd5-49f7-a2ed-1eed33e6806b")
+	)
 	(label "+3V3"
 		(at 49.53 156.21 0)
 		(effects
@@ -9206,7 +9705,7 @@
 		(uuid "99c90562-07a4-4950-9467-05693c2121cc")
 	)
 	(label "E4N"
-		(at 148.59 62.23 180)
+		(at 148.59 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9685,16 +10184,6 @@
 		)
 		(uuid "dfca09a3-8a0f-4104-a86a-5379951cba56")
 	)
-	(label "E8P"
-		(at 148.59 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e0188e47-cf31-4eeb-bf19-471ec8186991")
-	)
 	(label "IMU_SCL"
 		(at 299.72 50.8 180)
 		(effects
@@ -9933,6 +10422,104 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 154.94 87.63 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02a3b61e-6dae-47aa-8005-9db863a3de62")
+		(property "Reference" "RN4"
+			(at 154.686 79.756 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 154.686 77.216 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+			(at 154.94 94.615 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 154.94 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "600f8594-1834-4edf-b467-d922c722fcd4")
+		)
+		(pin "2"
+			(uuid "73287315-0df7-4846-8b0f-9a5f7dfa7153")
+		)
+		(pin "3"
+			(uuid "0cca5284-9838-4dc3-b401-9a226e299607")
+		)
+		(pin "4"
+			(uuid "be4038a9-8bdb-457a-b3cb-185f8e1f8aa3")
+		)
+		(pin "5"
+			(uuid "0c00e0f9-1d95-45eb-9e46-69f7b9cf6969")
+		)
+		(pin "6"
+			(uuid "a734dfaa-5af0-4e8c-84a8-539ba63de1fe")
+		)
+		(pin "7"
+			(uuid "e5ffcce4-e876-4f08-8c72-0c9a09729801")
+		)
+		(pin "8"
+			(uuid "9ff5faf5-7ce4-49e6-980d-c605c8889394")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "RN4")
 					(unit 1)
 				)
 			)
@@ -10500,6 +11087,104 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 154.94 57.15 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c128dde-40c5-4de0-9bda-dccab6d6a033")
+		(property "Reference" "RN2"
+			(at 154.686 49.276 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 154.686 46.736 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+			(at 154.94 64.135 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 154.94 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "252818d3-58ee-4172-9af8-df206d517484")
+		)
+		(pin "2"
+			(uuid "9489c5d5-f183-4635-8588-96627b460726")
+		)
+		(pin "3"
+			(uuid "7da54216-6a67-4b20-8d3b-04c1032fdea6")
+		)
+		(pin "4"
+			(uuid "e84d8ed4-f100-4bc5-b015-0035707d66c0")
+		)
+		(pin "5"
+			(uuid "2bcccc17-f58b-4009-bbaf-6cd3937e2b4c")
+		)
+		(pin "6"
+			(uuid "2139cd8e-c198-4ba6-92c5-527be29878d3")
+		)
+		(pin "7"
+			(uuid "90104e19-d6bc-4bdf-9985-5e0b3d5cd268")
+		)
+		(pin "8"
+			(uuid "56a1b555-13f7-416b-aa46-f09bacea575b")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "RN2")
 					(unit 1)
 				)
 			)
@@ -11161,85 +11846,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 156.21 59.69 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "22c3fdfa-93eb-4b70-a6d3-32db97e1fd5a")
-		(property "Reference" "R12"
-			(at 161.29 58.928 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 59.69 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 61.468 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6dd1a542-ddfc-4fcc-866b-7a8b39803c0f")
-		)
-		(pin "2"
-			(uuid "84de3a63-5643-48d6-ac7b-896cfc749bc7")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 181.61 118.11 0)
 		(unit 1)
@@ -11546,85 +12152,6 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 156.21 85.09 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2bb22bc0-407d-4435-94ee-75bd1bf98c72")
-		(property "Reference" "R19"
-			(at 161.798 84.328 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 85.09 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 83.312 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c3a8802-a9bc-4466-9de8-6a306945dbbc")
-		)
-		(pin "2"
-			(uuid "fc3203af-439a-442e-ae10-46905cbd657e")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -12644,85 +13171,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 156.21 90.17 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3bc01523-556f-49c0-b673-ba445c323d3c")
-		(property "Reference" "R20"
-			(at 161.798 89.154 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 90.17 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 91.948 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f7b34471-0839-46f5-a8be-7475e7c19169")
-		)
-		(pin "2"
-			(uuid "561b004d-fe27-4eab-a677-356a7ebce4aa")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 134.62 63.5 0)
 		(unit 1)
@@ -13047,8 +13495,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 156.21 77.47 270)
+		(lib_id "Device:R_Pack04")
+		(at 154.94 41.91 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13056,9 +13505,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3cdf89a3-0da7-4edc-80a5-199b5336e968")
-		(property "Reference" "R17"
-			(at 161.798 76.708 90)
+		(uuid "3d5b0801-5cf9-412d-a00a-9678bf7148fe")
+		(property "Reference" "RN1"
+			(at 154.686 34.036 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13068,7 +13517,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 156.21 77.47 90)
+			(at 154.686 31.496 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13077,8 +13526,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 75.692 90)
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+			(at 154.94 48.895 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13089,7 +13538,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 77.47 0)
+			(at 154.94 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13099,8 +13548,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 156.21 77.47 0)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 154.94 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13111,15 +13560,33 @@
 			)
 		)
 		(pin "1"
-			(uuid "b20b0216-05bc-46f4-9fed-ce7a259263a3")
+			(uuid "af36f328-1932-49fa-a907-ce1dbb35e6ff")
 		)
 		(pin "2"
-			(uuid "4d035d2e-9032-4a29-a04e-ce3e96ac92a8")
+			(uuid "a585cc98-c8af-4c4d-b23f-9064fcd96c78")
+		)
+		(pin "3"
+			(uuid "2885d8d8-9744-4473-aa7c-db3a91b58f23")
+		)
+		(pin "4"
+			(uuid "c2efdd16-9e10-41a8-b569-7cc817fc92d7")
+		)
+		(pin "5"
+			(uuid "287e2d4c-8bac-4808-b3ee-7ebe2a205a06")
+		)
+		(pin "6"
+			(uuid "b6ac834e-9f7f-4818-8c71-8c45e154fa6f")
+		)
+		(pin "7"
+			(uuid "e1d883be-3866-464b-b172-456b8ed1fd15")
+		)
+		(pin "8"
+			(uuid "2787fb50-3765-4763-9c28-196434306529")
 		)
 		(instances
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R17")
+					(reference "RN1")
 					(unit 1)
 				)
 			)
@@ -13280,85 +13747,6 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 156.21 74.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "46ca2027-d5c1-4148-a9c6-661252d0cfb1")
-		(property "Reference" "R16"
-			(at 161.798 74.168 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 76.708 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66b4d6f2-c66c-490b-9a5e-2940053f8918")
-		)
-		(pin "2"
-			(uuid "c6d6d8bf-e221-476d-b3fa-0b4addd9f6fb")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -13761,85 +14149,6 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 156.21 67.31 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4e40c3f0-8b14-46f2-9a28-1366c6ae638a")
-		(property "Reference" "R14"
-			(at 161.29 66.294 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 67.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 69.088 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6c698914-0a9c-4222-a2fb-b0980a94b5d1")
-		)
-		(pin "2"
-			(uuid "11927219-af1b-4ce1-8f19-821a3f982502")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -15399,85 +15708,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 156.21 52.07 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "63a77ddd-d5f2-4fb7-9d61-6e66af73fd7b")
-		(property "Reference" "R10"
-			(at 161.29 51.054 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 52.07 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 53.848 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f0c314ba-1d1a-4fa6-b46f-5159b24e6a62")
-		)
-		(pin "2"
-			(uuid "6c3e7485-9363-4ad2-bfd1-e28c75fc8a49")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 227.33 186.69 0)
 		(unit 1)
@@ -15805,85 +16035,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 156.21 39.37 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "68f3bfa8-dab3-4002-a7f7-20fce84ff9f4")
-		(property "Reference" "R7"
-			(at 161.544 38.354 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 155.956 39.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 37.592 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "207cae1c-67c5-406c-90ac-cc43546f955d")
-		)
-		(pin "2"
-			(uuid "b3b06670-ad67-45ac-988d-9f9caa44e666")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 43.18 110.49 90)
 		(unit 1)
 		(body_style 1)
@@ -16035,85 +16186,6 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "#PWR045")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 156.21 62.23 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6d3dd49c-d278-4924-a073-cadd3e3ebcf7")
-		(property "Reference" "R13"
-			(at 161.29 61.468 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 62.23 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 60.452 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6d37e46f-1239-437a-8f8a-2f8452021d27")
-		)
-		(pin "2"
-			(uuid "f01b2a5d-48d5-4c1a-83fa-29bfbd8e929d")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -16523,85 +16595,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 156.21 44.45 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7d986953-e8df-44c1-92b1-a91655c9b275")
-		(property "Reference" "R8"
-			(at 161.29 43.434 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 44.704 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 46.228 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a8ca29ff-c736-4e47-a83f-3ec7e65eb97f")
-		)
-		(pin "2"
-			(uuid "3d7cec16-ab12-4e93-ae16-29cb2b725ef3")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 361.95 182.88 180)
 		(unit 1)
 		(body_style 1)
@@ -16836,85 +16829,6 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "C22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 156.21 46.99 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "806df4fa-dc2b-43ae-8b19-8b3c57188d3e")
-		(property "Reference" "R9"
-			(at 161.544 45.974 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 46.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 45.212 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "74930b4e-a1fe-4226-8117-186bba93bbf7")
-		)
-		(pin "2"
-			(uuid "35a8c1d9-60cf-49d8-8933-6617158bb2dc")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -18982,85 +18896,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 156.21 82.55 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b06c930f-27cf-43fe-aa5f-bea204110346")
-		(property "Reference" "R18"
-			(at 161.798 81.788 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 82.55 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 84.328 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b00340a2-cf66-4809-a7e9-0668018c3351")
-		)
-		(pin "2"
-			(uuid "3ba53921-5a8f-42c6-89a6-fe02f0bb5a8a")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 261.62 167.64 90)
 		(unit 1)
@@ -20043,6 +19878,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 154.94 72.39 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc702a55-6c25-4fc1-8f63-5d272144dfd2")
+		(property "Reference" "RN3"
+			(at 154.686 64.516 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 154.686 61.976 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+			(at 154.94 79.375 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 154.94 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2ec991d-ac9e-482a-8761-2bbb3bf7b492")
+		)
+		(pin "2"
+			(uuid "7cd886ea-1536-40ee-82aa-e3a4ccf0ce66")
+		)
+		(pin "3"
+			(uuid "0a3fce2a-b3b7-4985-b684-42c92b335c68")
+		)
+		(pin "4"
+			(uuid "b6144203-4969-4f06-a5ff-0d6e86c0e7c0")
+		)
+		(pin "5"
+			(uuid "b47a94f3-f1ed-4d6a-bbfc-e19ccce2c69b")
+		)
+		(pin "6"
+			(uuid "a6453c11-26eb-4085-a62c-5b5e29efd18b")
+		)
+		(pin "7"
+			(uuid "c2c8b081-36ee-41cc-89ab-911c21988609")
+		)
+		(pin "8"
+			(uuid "786b931b-7458-48d5-8488-57f95bb5c4fd")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "RN3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 201.93 109.22 0)
 		(unit 1)
@@ -20521,85 +20454,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 156.21 69.85 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d80b4e8f-58d4-4f8e-b8f1-7b69933fa6ee")
-		(property "Reference" "R15"
-			(at 161.798 69.088 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 69.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 68.072 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8293a60a-b899-4339-9599-d8e22fafab94")
-		)
-		(pin "2"
-			(uuid "52a47fdb-3cd2-4828-aa86-0db7fa34f29d")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 86.36 173.99 0)
 		(unit 1)
@@ -20914,85 +20768,6 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 156.21 54.61 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dfa320f6-a3bf-44e9-81ec-8ee13a0414b1")
-		(property "Reference" "R11"
-			(at 161.29 53.594 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 54.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 52.832 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "00caab75-6809-49de-acbb-21e717d02cc6")
-		)
-		(pin "2"
-			(uuid "135d813b-790d-45d6-ac37-18d40e968be4")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -21513,85 +21288,6 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 156.21 92.71 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eb25b634-d59a-4f21-8a65-45fb37b9030c")
-		(property "Reference" "R21"
-			(at 161.798 91.694 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 156.21 92.71 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 90.932 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ce5722a6-5add-4ae1-b882-2108b738888f")
-		)
-		(pin "2"
-			(uuid "8fa77cfb-5e35-4bae-bcce-e6387fc8de1d")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -22251,85 +21947,6 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 156.21 36.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fa83cd40-18cb-4ef0-839e-7c4175791dc2")
-		(property "Reference" "R6"
-			(at 161.544 35.814 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 155.956 36.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.21 38.608 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 156.21 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ee1aa0e-97a3-477b-8fa6-434d07d413f3")
-		)
-		(pin "2"
-			(uuid "c94a36c3-9422-4ce0-a3c5-72031ea9fbfd")
-		)
-		(instances
-			(project "Neura"
-				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
-					(reference "R6")
 					(unit 1)
 				)
 			)
