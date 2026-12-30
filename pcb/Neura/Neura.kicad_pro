@@ -648,7 +648,7 @@
         "uuid": "cce34df8-81da-4567-8d05-2d6640d6f653"
       }
     ],
-    "used_designators": "VBAT_VCC1,U1-5,TP1-7,SW1,R1-33,VBAT_GND1,C1-49,#PWR1-49,D1-3,#FLG1-3,J1-3",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
