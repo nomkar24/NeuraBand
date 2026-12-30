@@ -9064,6 +9064,16 @@
 		)
 		(uuid "1cfe7165-1003-4dc3-be18-12a00cfae52e")
 	)
+	(label "5N"
+		(at 229.87 1.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e3e7e16-ee97-4b08-8cde-9bd05d20162a")
+	)
 	(label "BIAS_E"
 		(at 52.07 78.74 0)
 		(effects
@@ -9073,6 +9083,16 @@
 			(justify left bottom)
 		)
 		(uuid "1fb4c5f2-9728-472f-8354-e9e2cb04598c")
+	)
+	(label "3N"
+		(at 254 -17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20d881b4-b688-422c-b2ed-388be4897072")
 	)
 	(label "DIN"
 		(at 388.62 66.04 0)
@@ -9123,6 +9143,16 @@
 			(justify left bottom)
 		)
 		(uuid "2359adc9-178e-4b85-825f-643cd91692e8")
+	)
+	(label "6N"
+		(at 241.3 1.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27a76df5-b5c3-4e22-9078-8f75c379947a")
 	)
 	(label "E2P"
 		(at 148.59 41.91 180)
@@ -9234,6 +9264,16 @@
 		)
 		(uuid "3689e251-6887-48f4-a2cf-195e75ad68b3")
 	)
+	(label "1P"
+		(at 229.87 -25.4 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37958e8c-7e39-4ee7-bde7-93f11318e10d")
+	)
 	(label "5N"
 		(at 163.83 69.85 0)
 		(effects
@@ -9334,6 +9374,16 @@
 		)
 		(uuid "478b2854-6a32-4c82-904d-ffe657659978")
 	)
+	(label "8N"
+		(at 264.16 1.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "47c8a658-3e99-43c1-8fa3-e63d602c076f")
+	)
 	(label "VBAT"
 		(at 175.26 161.29 0)
 		(effects
@@ -9393,6 +9443,16 @@
 			(justify left bottom)
 		)
 		(uuid "5062f839-f1ff-4f84-b1e7-e77fe9447acd")
+	)
+	(label "4N"
+		(at 264.16 -17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53acaf37-817d-4e3b-bd7d-f8d6920cbd94")
 	)
 	(label "4N"
 		(at 134.62 59.69 0)
@@ -9544,6 +9604,16 @@
 		)
 		(uuid "7951cbad-2e68-4146-a602-c15e5809bb2a")
 	)
+	(label "8P"
+		(at 264.16 -6.35 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c34cf96-ca22-4a67-ac21-c22f6e0523ae")
+	)
 	(label "E8P"
 		(at 148.59 87.63 180)
 		(effects
@@ -9583,6 +9653,16 @@
 			(justify right bottom)
 		)
 		(uuid "8816f0cf-0c47-4667-b78f-79b5dda94806")
+	)
+	(label "5P"
+		(at 229.87 -6.35 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88731ed0-ebf8-409d-bfab-24d632ada439")
 	)
 	(label "VBAT"
 		(at 152.4 185.42 0)
@@ -9654,6 +9734,16 @@
 		)
 		(uuid "92898aa2-7cd2-4b25-8011-d01dc7f67fca")
 	)
+	(label "1N"
+		(at 229.87 -17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9466e2ca-d50f-4250-a118-9199644ffa8c")
+	)
 	(label "BIAS_E"
 		(at 234.95 39.37 0)
 		(effects
@@ -9663,6 +9753,16 @@
 			(justify left bottom)
 		)
 		(uuid "961962f9-341b-402b-a76b-2373e2a51aa4")
+	)
+	(label "7N"
+		(at 254 1.27 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "96365208-80ac-4972-823b-37a228d71c15")
 	)
 	(label "E6P"
 		(at 52.07 50.8 0)
@@ -9864,6 +9964,16 @@
 		)
 		(uuid "abc592e7-fe42-40d7-873c-1c90167a14c8")
 	)
+	(label "2N"
+		(at 241.3 -17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae5ea81f-9e17-4290-b8db-b9039f80636c")
+	)
 	(label "IMU_SDA"
 		(at 30.48 177.8 180)
 		(effects
@@ -9943,6 +10053,16 @@
 			(justify right bottom)
 		)
 		(uuid "b82ae0b9-0d50-4f6a-828d-8d701942d376")
+	)
+	(label "4P"
+		(at 264.16 -25.4 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b9ec717c-f00b-4c3e-8dcb-0354ee60408e")
 	)
 	(label "5P"
 		(at 229.87 77.47 90)
@@ -10184,6 +10304,16 @@
 		)
 		(uuid "dfca09a3-8a0f-4104-a86a-5379951cba56")
 	)
+	(label "6P"
+		(at 241.3 -6.35 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e60a094b-f6fc-4dfb-b9a0-fb58c5fe7b20")
+	)
 	(label "IMU_SCL"
 		(at 299.72 50.8 180)
 		(effects
@@ -10203,6 +10333,16 @@
 			(justify left bottom)
 		)
 		(uuid "ed552fa1-270c-4f14-9a7f-37886d5412e7")
+	)
+	(label "2P"
+		(at 241.3 -25.4 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed776be6-e921-41b6-8e76-61d8a8d49e12")
 	)
 	(label "E3N"
 		(at 148.59 54.61 180)
@@ -10233,6 +10373,26 @@
 			(justify left bottom)
 		)
 		(uuid "eff0e198-435d-48df-a51a-14d7f8350836")
+	)
+	(label "3P"
+		(at 254 -25.4 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f05b9264-011a-4be0-8752-1da884ea7d1b")
+	)
+	(label "7P"
+		(at 254 -6.35 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0b7b684-d19d-45a1-accc-6b887ad32e6b")
 	)
 	(label "8P"
 		(at 264.16 77.47 90)
@@ -10527,6 +10687,88 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 254 -2.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "036d234d-f878-4bd3-b840-31a63893861b")
+		(property "Reference" "C55"
+			(at 257.81 -3.8101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nf"
+			(at 257.81 -1.2701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 254.9652 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 -2.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 254 -2.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a35b72a8-7808-4d1b-89f4-5aec977eab8e")
+		)
+		(pin "1"
+			(uuid "c1d63037-df60-4268-9cb3-aecc7fd2a960")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 214.63 55.88 0)
 		(unit 1)
 		(body_style 1)
@@ -10684,6 +10926,88 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 241.3 -21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0716c957-43d1-4aca-87e6-fd01e8274174")
+		(property "Reference" "C52"
+			(at 245.11 -22.8601 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nf"
+			(at 245.11 -20.3201 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 242.2652 -17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 -21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 241.3 -21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5d69c4c8-e05c-4eb4-a748-798edbb5d8ea")
+		)
+		(pin "1"
+			(uuid "7a08a685-4c16-4187-8aea-57e3f0d5df06")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -13996,6 +14320,88 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 264.16 -21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4abd0bb1-6776-48b8-a780-d8eec84698f1")
+		(property "Reference" "C56"
+			(at 267.97 -22.8601 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nf"
+			(at 267.97 -20.3201 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 265.1252 -17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 -21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 264.16 -21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b6848162-d797-4388-90a9-6f7c1e2e0c15")
+		)
+		(pin "1"
+			(uuid "0f6bbad4-5441-468a-b47a-8c2347f26b29")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 36.83 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -15630,6 +16036,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 229.87 -21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "625a4be5-92be-4ae6-a40a-eefa075eb055")
+		(property "Reference" "C50"
+			(at 233.68 -22.8601 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nf"
+			(at 233.68 -20.3201 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 230.8352 -17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 -21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 229.87 -21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6d3ee38a-d9a5-41db-91c2-bb86b0a74c80")
+		)
+		(pin "1"
+			(uuid "c3929057-cda8-404a-9584-e5d5c9cb0bbe")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 207.01 125.73 0)
 		(unit 1)
@@ -16028,6 +16516,88 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 241.3 -2.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "676cea72-e85a-4439-ac98-7c13d0dbf278")
+		(property "Reference" "C53"
+			(at 245.11 -3.8101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nf"
+			(at 245.11 -1.2701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 242.2652 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 -2.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 241.3 -2.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2aa1e4d1-eee3-4506-91bb-4834aae756af")
+		)
+		(pin "1"
+			(uuid "4d9ce6a9-b554-42cf-8920-3049d84b431c")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C53")
 					(unit 1)
 				)
 			)
@@ -19235,6 +19805,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 264.16 -2.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd3f8a42-ca28-440a-9e72-9930e0c1a4a7")
+		(property "Reference" "C57"
+			(at 267.97 -3.8101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nf"
+			(at 267.97 -1.2701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 265.1252 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 -2.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 264.16 -2.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7f271ec2-b254-4c95-ac09-756d3ee8253a")
+		)
+		(pin "1"
+			(uuid "f641d7d4-90d8-4485-af27-bee6a3075810")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 325.12 152.4 0)
 		(unit 1)
@@ -20614,6 +21266,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 229.87 -2.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc7ec0a2-cbf7-46a2-b017-02f0b34563ec")
+		(property "Reference" "C51"
+			(at 233.68 -3.8101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nf"
+			(at 233.68 -1.2701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 230.8352 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 -2.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 229.87 -2.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "93aeb7d3-f7a2-4756-b929-be6ee839f482")
+		)
+		(pin "1"
+			(uuid "d3dc3240-2c57-4cbf-a0a9-834a76603cd2")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 36.83 118.11 0)
 		(unit 1)
@@ -21288,6 +22022,88 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 254 -21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eac6ca9a-a137-4010-abf5-673874dbe4fb")
+		(property "Reference" "C54"
+			(at 257.81 -22.8601 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nf"
+			(at 257.81 -20.3201 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 254.9652 -17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 -21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 254 -21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2bbff7d8-c80c-413b-9e71-ae75a7ebcbe7")
+		)
+		(pin "1"
+			(uuid "a7c9812a-9151-4876-9a70-4e7a9fdc1f77")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "C54")
 					(unit 1)
 				)
 			)

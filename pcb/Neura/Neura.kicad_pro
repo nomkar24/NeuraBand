@@ -886,7 +886,7 @@
         "uuid": "cce34df8-81da-4567-8d05-2d6640d6f653"
       }
     ],
-    "used_designators": "RN1-4",
+    "used_designators": "#PWR49-50,C50-57,RN1-4",
     "variants": []
   },
   "sheets": [
