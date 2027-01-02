@@ -3332,6 +3332,158 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -4049,6 +4201,172 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:1N5822"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1N5822"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_THT:D_DO-201AD_P15.24mm_Horizontal"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.vishay.com/docs/88526/1n5820.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "40V 3A Schottky Barrier Rectifier Diode, DO-201AD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*DO?201AD*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1N5822_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1N5822_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5553,6 +5871,357 @@
 			(symbol "SW_Push_1_1")
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push_DPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_Push_DPDT"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Momentary Switch, dual pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch dual-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_DPDT_0_0"
+				(circle
+					(center -2.032 5.08)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -7.62)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Push_DPDT_0_1"
+				(polyline
+					(pts
+						(xy -1.524 5.334) (xy 2.3368 7.0612)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -4.826) (xy 2.3368 -3.0988)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.874) (xy 0 6.096)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.556) (xy 0 4.572)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.016) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 7.62)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Push_DPDT_1_1"
+				(rectangle
+					(start -3.175 8.89)
+					(end 3.175 -8.89)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 7.62 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -6112,6 +6781,12 @@
 		(uuid "32f5cf79-4e34-4ef5-8dc5-9031675fa244")
 	)
 	(junction
+		(at 148.59 231.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3416cdab-1dbd-42fe-a78d-2cfab4f0a2d9")
+	)
+	(junction
 		(at 123.19 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6394,6 +7069,12 @@
 		(uuid "fce63f75-b822-4eeb-87b3-893a71a5a3d7")
 	)
 	(junction
+		(at 161.6456 228.3714)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fcfe0860-ac23-40f4-8a8a-9846a0dc4c34")
+	)
+	(junction
 		(at 73.66 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6436,6 +7117,10 @@
 		(uuid "45a57133-ced9-4397-b442-c2eb5436072b")
 	)
 	(no_connect
+		(at 159.1056 233.4514)
+		(uuid "5d38f567-d4d4-4344-a133-e4278b55b54b")
+	)
+	(no_connect
 		(at 335.28 81.28)
 		(uuid "685aab94-4b98-447b-acbf-38fe4da12b79")
 	)
@@ -6474,6 +7159,10 @@
 	(no_connect
 		(at 388.62 63.5)
 		(uuid "c4877bee-1225-4cae-9f01-bfefc77ebd53")
+	)
+	(no_connect
+		(at 159.1056 223.2914)
+		(uuid "c50df904-2d99-436c-b580-a4b115377357")
 	)
 	(no_connect
 		(at 388.62 50.8)
@@ -6825,6 +7514,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 225.8314) (xy 148.59 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "225086ea-bdd6-4f42-8146-93a5b8d32dac")
+	)
+	(wire
+		(pts
 			(xy 388.62 43.18) (xy 384.81 43.18)
 		)
 		(stroke
@@ -6862,6 +7561,16 @@
 			(type default)
 		)
 		(uuid "27c5f4f5-3ced-4ba9-8429-0397a108b216")
+	)
+	(wire
+		(pts
+			(xy 159.1056 228.3714) (xy 161.6456 228.3714)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27ed8d25-3be4-40c2-9888-3565b664bcbe")
 	)
 	(wire
 		(pts
@@ -7115,6 +7824,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.6456 228.3714) (xy 167.9956 228.3714)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "453d6e91-75e4-499b-960b-693a189322bf")
+	)
+	(wire
+		(pts
 			(xy 160.02 62.23) (xy 163.83 62.23)
 		)
 		(stroke
@@ -7365,6 +8084,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 231.14) (xy 140.97 232.156)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c6fc5a2-2796-484d-a190-4385b6789b55")
+	)
+	(wire
+		(pts
 			(xy 175.26 161.29) (xy 175.26 163.83)
 		)
 		(stroke
@@ -7472,6 +8201,16 @@
 			(type default)
 		)
 		(uuid "679cb40b-d072-4326-b61a-05dd6524b89d")
+	)
+	(wire
+		(pts
+			(xy 148.59 235.9914) (xy 148.9456 235.9914)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67eb2b09-137f-4f0d-a064-282aa0af14ed")
 	)
 	(wire
 		(pts
@@ -7685,6 +8424,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 239.776) (xy 140.97 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77d18b39-b15f-46d8-a945-d902e7070353")
+	)
+	(wire
+		(pts
 			(xy 148.59 57.15) (xy 149.86 57.15)
 		)
 		(stroke
@@ -7712,6 +8461,16 @@
 			(type default)
 		)
 		(uuid "7944c8f0-c6ea-4f77-abc8-c98ab34d7d3a")
+	)
+	(wire
+		(pts
+			(xy 148.4884 231.14) (xy 148.59 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79555064-3752-4f22-9752-f986399b254e")
 	)
 	(wire
 		(pts
@@ -8135,6 +8894,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.6456 228.3714) (xy 161.6456 238.5314)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d69a2b3-32ff-447b-88c7-45afd541a326")
+	)
+	(wire
+		(pts
 			(xy 30.48 180.34) (xy 34.29 180.34)
 		)
 		(stroke
@@ -8212,6 +8981,16 @@
 			(type default)
 		)
 		(uuid "a82bb2fe-b480-4196-8af8-18bb7c3da460")
+	)
+	(wire
+		(pts
+			(xy 159.1056 238.5314) (xy 161.6456 238.5314)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a896e8e4-b31d-4817-a37c-dad139d2e7e1")
 	)
 	(wire
 		(pts
@@ -8615,6 +9394,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 225.8314) (xy 148.9456 225.8314)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7995d99-45d9-4cef-872d-9a9e465a5251")
+	)
+	(wire
+		(pts
 			(xy 388.62 63.5) (xy 384.81 63.5)
 		)
 		(stroke
@@ -8842,6 +9631,16 @@
 			(type default)
 		)
 		(uuid "d83b7da8-6411-46be-bbbd-48c41f6f6cde")
+	)
+	(wire
+		(pts
+			(xy 148.59 231.14) (xy 148.59 235.9914)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d86f2ae0-606b-483c-b616-ea705f6d490b")
 	)
 	(wire
 		(pts
@@ -9573,7 +10372,7 @@
 		)
 		(uuid "2f9f4fb4-7627-4db0-a354-66285ba4c597")
 	)
-	(label "+3V3"
+	(label "+3V3_P"
 		(at 36.83 217.17 180)
 		(effects
 			(font
@@ -9653,7 +10452,7 @@
 		)
 		(uuid "382b1070-8198-436b-aef6-5a7eb2896a83")
 	)
-	(label "+3V3"
+	(label "+3V3_P"
 		(at 69.85 217.17 180)
 		(effects
 			(font
@@ -9683,7 +10482,7 @@
 		)
 		(uuid "3f339959-b499-4fdf-b5cc-e3f223915e4a")
 	)
-	(label "+3V3"
+	(label "+3V3_P"
 		(at 367.03 110.49 0)
 		(effects
 			(font
@@ -9843,16 +10642,6 @@
 		)
 		(uuid "54c9fe58-0e2f-47c7-a143-c25f6159453b")
 	)
-	(label "E1P"
-		(at 52.07 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "58ff5469-e6e2-4f82-80d3-11f4bb28e843")
-	)
 	(label "E6N"
 		(at 52.07 48.26 0)
 		(effects
@@ -9894,7 +10683,7 @@
 		(uuid "67771c0e-7604-404d-a3e2-d1d6339f1add")
 	)
 	(label "E4N"
-		(at 52.07 60.96 0)
+		(at 52.07 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9952,6 +10741,16 @@
 			(justify left bottom)
 		)
 		(uuid "7184c95b-7cdc-40bc-954f-d4d1e798c0e9")
+	)
+	(label "E1N"
+		(at 52.07 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "759166d2-f501-4bd3-bb06-8336180984c6")
 	)
 	(label "E8P"
 		(at 52.07 40.64 0)
@@ -10164,6 +10963,16 @@
 		(uuid "9885c0b0-4aa2-4ac0-8386-acaa9cc7920c")
 	)
 	(label "+3V3"
+		(at 167.9956 228.3714 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9989467c-c341-4d85-bfd9-41452858fbd5")
+	)
+	(label "+3V3"
 		(at 327.66 81.28 270)
 		(effects
 			(font
@@ -10212,6 +11021,16 @@
 			(justify left bottom)
 		)
 		(uuid "9c59324c-0812-44de-bcc4-6f5985d87c9d")
+	)
+	(label "E1P"
+		(at 52.07 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9de9b4b4-5145-4865-9997-f158e1255a40")
 	)
 	(label "2N"
 		(at 111.76 59.69 0)
@@ -10262,6 +11081,16 @@
 			(justify left bottom)
 		)
 		(uuid "a116af2f-3cb0-4fea-9dc2-8452f2385ae8")
+	)
+	(label "+3V3_P"
+		(at 140.97 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a5316993-e59f-4684-a0d4-487dfe65facb")
 	)
 	(label "NREST"
 		(at 299.72 40.64 180)
@@ -10344,7 +11173,7 @@
 		(uuid "ab384796-762b-4729-81cb-095a38231459")
 	)
 	(label "E4P"
-		(at 52.07 58.42 0)
+		(at 52.07 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10812,16 +11641,6 @@
 			(justify left bottom)
 		)
 		(uuid "f67b5b3b-c428-4af1-ae89-f2b1cb07027c")
-	)
-	(label "E1N"
-		(at 52.07 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f80c79f9-f331-4570-be40-ad7b964150a2")
 	)
 	(label "4P"
 		(at 163.83 59.69 0)
@@ -17726,6 +18545,217 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N5822")
+		(at 140.97 235.966 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c732bb7-f904-49cf-9d70-8051aa654750")
+		(property "Reference" "D75"
+			(at 138.4808 235.458 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SS14"
+			(at 143.51 238.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 136.525 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/88526/1n5820.pdf"
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PART_NUMBER" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PRICE-STOCK" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" ""
+			(at 140.97 235.966 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e734ab8-1357-4c7c-a38f-796f164ebbfb")
+		)
+		(pin "2"
+			(uuid "967aca7d-2265-448b-8c0f-3f80edc70ed6")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "D75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 351.79 114.3 0)
 		(unit 1)
@@ -20192,6 +21222,217 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 144.78 231.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b350d519-3778-4ff1-881d-c010c44f487b")
+		(property "Reference" "F2"
+			(at 144.6784 228.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1A"
+			(at 144.78 233.172 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
+			(at 144.78 232.918 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PART_NUMBER" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ARROW_PRICE-STOCK" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_1" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_NAME" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 144.78 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" ""
+			(at 144.78 231.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" ""
+			(at 144.78 231.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22392cc0-2414-4107-abce-8d0904280a23")
+		)
+		(pin "2"
+			(uuid "160bbd9a-c407-4a83-ac06-cf30888cf582")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "F2")
 					(unit 1)
 				)
 			)
@@ -22918,6 +24159,119 @@
 			(project "Neura"
 				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_DPDT")
+		(at 154.0256 230.9114 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f04b4b3f-3fcc-4b98-a8e2-526c26d277e9")
+		(property "Reference" "SW4"
+			(at 146.9136 221.0054 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Switch"
+			(at 146.9136 223.5454 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPDT_PCM12"
+			(at 154.0256 225.8314 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.0256 225.8314 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Momentary Switch, dual pole double throw"
+			(at 154.0256 230.9114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" ""
+			(at 154.0256 230.9114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" ""
+			(at 154.0256 230.9114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "c34f9273-0368-4b4a-abf6-a256b90c4db4")
+		)
+		(pin "1"
+			(uuid "925040fa-1d48-4955-bb40-257c9ef89949")
+		)
+		(pin "6"
+			(uuid "b0dc7dc0-a47d-46bc-900e-9c43a302f24f")
+		)
+		(pin "3"
+			(uuid "16c8d289-cf13-44b5-9921-48cdd4552d45")
+		)
+		(pin "4"
+			(uuid "c1e32ca6-3ee8-4bd5-8b42-5e0d59888997")
+		)
+		(pin "2"
+			(uuid "456260b1-5410-4a44-84f3-b99af70e6802")
+		)
+		(instances
+			(project "Neura"
+				(path "/cce34df8-81da-4567-8d05-2d6640d6f653"
+					(reference "SW4")
 					(unit 1)
 				)
 			)
